@@ -4,7 +4,7 @@
 
 ## Overview
 
-Atlas is an investor-ready MVP built with a production-grade architecture. It follows Clean Architecture principles with Domain-Driven Design (DDD) patterns, organized as a modular monorepo.
+Atlas is an MVP built with a modular architecture. It follows Clean Architecture principles with Domain-Driven Design (DDD) patterns, organized as a modular monorepo.
 
 ## Tech Stack
 
@@ -30,7 +30,7 @@ Atlas is an investor-ready MVP built with a production-grade architecture. It fo
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/atlas.git
+git clone https://github.com/winnzzy/Atlas.git
 cd atlas
 
 # Copy environment file
